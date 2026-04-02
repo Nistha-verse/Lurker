@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Hacker-style button */
+button {
+  padding: 14px 24px;
+  font-size: 16px;
+  font-family: monospace;
+  cursor: pointer;
+  background: black;
+  color: #00ff9f;
+  border: 1px solid #00ff9f;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #00ff9f;
+  color: black;
+  box-shadow: 0 0 10px #00ff9f;
+}
+
+button:hover::before {
+  content: "";
+}
+
+/* Overlay */
+#overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  color: #00ff9f;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+  transition: opacity 0.1s;
+}
+
+/* Terminal */
+#terminal {
+  font-family: monospace;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+/* ESC hint */
+#hint {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+/* Reveal text */
+#reveal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  color: red;
+  opacity: 0;
+  text-align: center;
+  letter-spacing: 3px;
+}
